@@ -1,0 +1,968 @@
+[
+ {
+  "file": "kitti_004531.jpg",
+  "kitti_frame": "004531",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     750.1,
+     190.9,
+     1156.5,
+     374.0
+    ],
+    "distance_m": 6.24,
+    "lateral_m": 2.4,
+    "occluded": 1,
+    "truncated": 0.27
+   },
+   {
+    "kind": "Car",
+    "box": [
+     472.4,
+     178.3,
+     669.0,
+     278.5
+    ],
+    "distance_m": 13.61,
+    "lateral_m": -0.61,
+    "occluded": 0,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_005086.jpg",
+  "kitti_frame": "005086",
+  "focal_px": 718.3351,
+  "objects": [
+   {
+    "kind": "Pedestrian",
+    "box": [
+     786.4,
+     159.7,
+     859.1,
+     349.3
+    ],
+    "distance_m": 7.0,
+    "lateral_m": 2.0,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     865.4,
+     153.8,
+     959.1,
+     348.9
+    ],
+    "distance_m": 7.17,
+    "lateral_m": 2.93,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     128.9,
+     165.2,
+     197.2,
+     348.0
+    ],
+    "distance_m": 7.65,
+    "lateral_m": -4.79,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     453.0,
+     165.4,
+     489.3,
+     270.2
+    ],
+    "distance_m": 12.81,
+    "lateral_m": -2.44,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     694.9,
+     162.9,
+     727.9,
+     240.3
+    ],
+    "distance_m": 16.72,
+    "lateral_m": 2.36,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     882.0,
+     154.7,
+     963.0,
+     274.4
+    ],
+    "distance_m": 10.84,
+    "lateral_m": 4.94,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     1131.7,
+     138.0,
+     1198.4,
+     282.1
+    ],
+    "distance_m": 9.39,
+    "lateral_m": 7.12,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     1001.2,
+     147.7,
+     1043.2,
+     260.2
+    ],
+    "distance_m": 11.49,
+    "lateral_m": 6.55,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     464.9,
+     172.2,
+     490.5,
+     238.8
+    ],
+    "distance_m": 18.81,
+    "lateral_m": -3.11,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Misc",
+    "box": [
+     455.4,
+     197.9,
+     489.1,
+     241.3
+    ],
+    "distance_m": 18.06,
+    "lateral_m": -3.27,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     445.6,
+     170.5,
+     463.9,
+     238.1
+    ],
+    "distance_m": 19.16,
+    "lateral_m": -3.97,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     548.4,
+     166.8,
+     576.7,
+     195.4
+    ],
+    "distance_m": 48.39,
+    "lateral_m": -2.59,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     441.7,
+     158.7,
+     518.2,
+     224.3
+    ],
+    "distance_m": 25.66,
+    "lateral_m": -4.23,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Van",
+    "box": [
+     481.7,
+     163.5,
+     532.0,
+     214.7
+    ],
+    "distance_m": 32.07,
+    "lateral_m": -4.14,
+    "occluded": 2,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_004764.jpg",
+  "kitti_frame": "004764",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     859.4,
+     140.9,
+     1241.0,
+     374.0
+    ],
+    "distance_m": 4.26,
+    "lateral_m": 2.99,
+    "occluded": 0,
+    "truncated": 0.82
+   },
+   {
+    "kind": "Car",
+    "box": [
+     0.0,
+     207.5,
+     281.4,
+     374.0
+    ],
+    "distance_m": 6.45,
+    "lateral_m": -4.82,
+    "occluded": 0,
+    "truncated": 0.73
+   },
+   {
+    "kind": "Car",
+    "box": [
+     666.7,
+     183.3,
+     773.8,
+     258.0
+    ],
+    "distance_m": 16.51,
+    "lateral_m": 2.35,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     406.0,
+     188.9,
+     483.7,
+     239.9
+    ],
+    "distance_m": 22.32,
+    "lateral_m": -5.06,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     632.0,
+     181.7,
+     685.0,
+     224.8
+    ],
+    "distance_m": 26.69,
+    "lateral_m": 1.7,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     458.1,
+     180.9,
+     509.7,
+     223.4
+    ],
+    "distance_m": 31.55,
+    "lateral_m": -5.47,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     490.4,
+     182.8,
+     524.2,
+     210.1
+    ],
+    "distance_m": 45.5,
+    "lateral_m": -6.46,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Cyclist",
+    "box": [
+     556.0,
+     178.5,
+     563.4,
+     195.7
+    ],
+    "distance_m": 78.87,
+    "lateral_m": -5.5,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Cyclist",
+    "box": [
+     562.6,
+     179.4,
+     569.8,
+     195.7
+    ],
+    "distance_m": 78.97,
+    "lateral_m": -4.79,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     614.1,
+     178.7,
+     648.6,
+     207.6
+    ],
+    "distance_m": 42.4,
+    "lateral_m": 1.19,
+    "occluded": 1,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_002104.jpg",
+  "kitti_frame": "002104",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     0.0,
+     202.2,
+     89.2,
+     254.1
+    ],
+    "distance_m": 23.98,
+    "lateral_m": -18.97,
+    "occluded": 1,
+    "truncated": 0.16
+   },
+   {
+    "kind": "Car",
+    "box": [
+     597.0,
+     185.3,
+     651.5,
+     219.2
+    ],
+    "distance_m": 34.11,
+    "lateral_m": 0.7,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Misc",
+    "box": [
+     702.8,
+     178.0,
+     718.1,
+     201.4
+    ],
+    "distance_m": 51.93,
+    "lateral_m": 7.22,
+    "occluded": 0,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_007006.jpg",
+  "kitti_frame": "007006",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     551.1,
+     169.9,
+     715.3,
+     328.1
+    ],
+    "distance_m": 9.19,
+    "lateral_m": 0.2,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Tram",
+    "box": [
+     793.8,
+     114.9,
+     1102.7,
+     206.4
+    ],
+    "distance_m": 31.65,
+    "lateral_m": 13.94,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     87.3,
+     183.8,
+     250.6,
+     255.2
+    ],
+    "distance_m": 18.47,
+    "lateral_m": -11.09,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Cyclist",
+    "box": [
+     151.5,
+     173.0,
+     194.1,
+     219.7
+    ],
+    "distance_m": 28.45,
+    "lateral_m": -17.25,
+    "occluded": 2,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_000764.jpg",
+  "kitti_frame": "000764",
+  "focal_px": 707.0493,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     1094.8,
+     184.2,
+     1223.0,
+     235.5
+    ],
+    "distance_m": 24.48,
+    "lateral_m": 19.21,
+    "occluded": 1,
+    "truncated": 0.1
+   },
+   {
+    "kind": "Car",
+    "box": [
+     1032.4,
+     183.9,
+     1157.1,
+     232.7
+    ],
+    "distance_m": 23.75,
+    "lateral_m": 16.29,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     952.8,
+     181.8,
+     1068.7,
+     234.3
+    ],
+    "distance_m": 24.23,
+    "lateral_m": 13.75,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     602.5,
+     172.6,
+     636.6,
+     202.9
+    ],
+    "distance_m": 36.83,
+    "lateral_m": 0.72,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     191.6,
+     151.6,
+     208.1,
+     199.1
+    ],
+    "distance_m": 30.0,
+    "lateral_m": -17.1,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     247.7,
+     154.0,
+     269.8,
+     217.6
+    ],
+    "distance_m": 21.61,
+    "lateral_m": -10.63,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Cyclist",
+    "box": [
+     643.1,
+     151.3,
+     701.5,
+     241.2
+    ],
+    "distance_m": 17.4,
+    "lateral_m": 1.6,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     239.8,
+     153.7,
+     256.3,
+     202.3
+    ],
+    "distance_m": 28.65,
+    "lateral_m": -14.48,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     437.9,
+     156.8,
+     473.5,
+     266.1
+    ],
+    "distance_m": 12.91,
+    "lateral_m": -2.76,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     462.5,
+     156.2,
+     533.0,
+     260.3
+    ],
+    "distance_m": 13.47,
+    "lateral_m": -2.08,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     517.5,
+     154.0,
+     564.5,
+     269.9
+    ],
+    "distance_m": 12.23,
+    "lateral_m": -1.07,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     767.4,
+     149.6,
+     830.1,
+     314.5
+    ],
+    "distance_m": 8.77,
+    "lateral_m": 2.39,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     774.5,
+     153.7,
+     844.2,
+     301.1
+    ],
+    "distance_m": 9.18,
+    "lateral_m": 2.93,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     564.0,
+     160.2,
+     621.9,
+     315.8
+    ],
+    "distance_m": 9.01,
+    "lateral_m": -0.21,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     596.8,
+     155.3,
+     653.0,
+     302.3
+    ],
+    "distance_m": 9.5,
+    "lateral_m": 0.42,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     650.9,
+     161.5,
+     696.8,
+     290.7
+    ],
+    "distance_m": 9.93,
+    "lateral_m": 0.98,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Pedestrian",
+    "box": [
+     462.6,
+     155.8,
+     502.3,
+     279.9
+    ],
+    "distance_m": 11.14,
+    "lateral_m": -1.88,
+    "occluded": 0,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_005625.jpg",
+  "kitti_frame": "005625",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     0.0,
+     190.8,
+     207.4,
+     361.8
+    ],
+    "distance_m": 7.28,
+    "lateral_m": -6.46,
+    "occluded": 0,
+    "truncated": 0.63
+   },
+   {
+    "kind": "Car",
+    "box": [
+     0.0,
+     184.4,
+     289.0,
+     313.2
+    ],
+    "distance_m": 9.75,
+    "lateral_m": -6.92,
+    "occluded": 3,
+    "truncated": 0.29
+   },
+   {
+    "kind": "Car",
+    "box": [
+     140.4,
+     179.7,
+     377.9,
+     271.4
+    ],
+    "distance_m": 14.29,
+    "lateral_m": -6.83,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     192.9,
+     159.4,
+     412.5,
+     255.5
+    ],
+    "distance_m": 16.89,
+    "lateral_m": -7.09,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Cyclist",
+    "box": [
+     513.7,
+     178.6,
+     533.3,
+     222.9
+    ],
+    "distance_m": 26.85,
+    "lateral_m": -3.25,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     1130.4,
+     175.6,
+     1241.0,
+     374.0
+    ],
+    "distance_m": 5.1,
+    "lateral_m": 6.23,
+    "occluded": 0,
+    "truncated": 0.91
+   },
+   {
+    "kind": "Car",
+    "box": [
+     986.6,
+     188.7,
+     1241.0,
+     358.6
+    ],
+    "distance_m": 7.55,
+    "lateral_m": 6.05,
+    "occluded": 3,
+    "truncated": 0.46
+   },
+   {
+    "kind": "Car",
+    "box": [
+     880.6,
+     182.7,
+     1174.6,
+     296.2
+    ],
+    "distance_m": 10.38,
+    "lateral_m": 5.81,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     848.7,
+     179.7,
+     1047.7,
+     271.0
+    ],
+    "distance_m": 12.98,
+    "lateral_m": 5.95,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     779.2,
+     180.2,
+     995.0,
+     260.2
+    ],
+    "distance_m": 15.5,
+    "lateral_m": 5.81,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     742.6,
+     183.3,
+     931.0,
+     244.9
+    ],
+    "distance_m": 18.4,
+    "lateral_m": 5.66,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     739.1,
+     171.8,
+     890.0,
+     237.5
+    ],
+    "distance_m": 20.75,
+    "lateral_m": 5.77,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     364.9,
+     180.7,
+     489.9,
+     221.8
+    ],
+    "distance_m": 27.9,
+    "lateral_m": -7.03,
+    "occluded": 1,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     399.7,
+     179.1,
+     504.7,
+     215.9
+    ],
+    "distance_m": 30.73,
+    "lateral_m": -6.7,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     632.3,
+     178.9,
+     676.1,
+     211.3
+    ],
+    "distance_m": 33.89,
+    "lateral_m": 1.98,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     620.8,
+     176.7,
+     646.7,
+     198.8
+    ],
+    "distance_m": 48.93,
+    "lateral_m": 1.56,
+    "occluded": 2,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Van",
+    "box": [
+     607.4,
+     168.5,
+     623.0,
+     187.0
+    ],
+    "distance_m": 94.95,
+    "lateral_m": 0.66,
+    "occluded": 2,
+    "truncated": 0.0
+   }
+  ]
+ },
+ {
+  "file": "kitti_006079.jpg",
+  "kitti_frame": "006079",
+  "focal_px": 721.5377,
+  "objects": [
+   {
+    "kind": "Car",
+    "box": [
+     226.2,
+     172.9,
+     283.8,
+     203.3
+    ],
+    "distance_m": 43.0,
+    "lateral_m": -21.12,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     306.6,
+     174.8,
+     344.2,
+     196.0
+    ],
+    "distance_m": 54.11,
+    "lateral_m": -21.32,
+    "occluded": 0,
+    "truncated": 0.0
+   },
+   {
+    "kind": "Car",
+    "box": [
+     573.5,
+     172.8,
+     610.3,
+     209.5
+    ],
+    "distance_m": 34.45,
+    "lateral_m": -0.89,
+    "occluded": 0,
+    "truncated": 0.0
+   }
+  ]
+ }
+]
