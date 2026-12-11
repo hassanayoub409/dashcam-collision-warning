@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# The official YOLOv2 weights (204 MB) are downloaded on first run, never committed
+models/yolov2.weights
+models/*.part
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
