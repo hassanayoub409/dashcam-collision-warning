@@ -70,7 +70,7 @@ def pill(text, color, fg=INK):
 # ---------------------------------------------------------------- model
 @st.cache_resource(show_spinner=False)
 def load_detector():
-    if not WEIGHTS_PATH.exists():
+    if not (WEIGHTS_PATH.exists() and CFG_PATH.exists()):
         bar = st.progress(0.0, text="First start: downloading the official YOLOv2 weights (204 MB)...")
         ensure_weights(progress=lambda f: bar.progress(min(f, 1.0), text=f"Downloading YOLOv2 weights: {f:.0%}"))
         bar.empty()
@@ -149,7 +149,7 @@ def init_state():
     for key, value in DEFAULTS.items():
         st.session_state.setdefault(key, value)
     if ev and not st.session_state.get("_eval_defaults"):
-        st.session_state["score"] = float(ev["recommended_score_threshold"])
+        st.session_state["score"] = round(float(ev["recommended_score_threshold"]) * 20) / 20   # slider step 0.05
         st.session_state["_eval_defaults"] = True
 
 
