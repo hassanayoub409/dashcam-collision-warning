@@ -40,7 +40,8 @@ frame ─► YOLOv2 (19×19×5 = 1,805 boxes) ─► score threshold + NMS ─�
   tests from the course still pass.
 - **Tiled detection (beyond the assignment).** YOLOv2 squeezes every image into a square, so a 1242×375 KITTI frame
   keeps only 49% of its width and pedestrians become slivers. The detector can also look at two overlapping halves
-  and merge all candidates before NMS. On 40 pedestrian-rich KITTI frames this took pedestrian AP from 20% to 61%.
+  and merge all candidates before NMS. On 1,500 KITTI frames this took pedestrian AP from 31% to 57% and the official
+  car AP from 40% to 59%, at about 2.7× the computing time.
 - **Distance.** `Z = f × H / h`: focal length f (from the camera's field of view), real height H, box height h.
   The car and person heights are *fitted* on half of the KITTI frames and *tested* on the other half.
 - **In my lane.** Side offset `X = (u − cₓ) × Z / f`; an object is in the path if its nearest edge is within half a
@@ -51,21 +52,45 @@ frame ─► YOLOv2 (19×19×5 = 1,805 boxes) ─► score threshold + NMS ─�
 
 ## Results on KITTI
 
-<!-- Fill in from the last cell of notebooks/evaluate_on_kitti.ipynb (or the app's "How reliable is it?" page). -->
-| | Whole frame (assignment) | Tiled |
-|---|---|---|
-| Car AP, IoU 0.7 (official), moderate | – | – |
-| Car AP, IoU 0.5, moderate | – | – |
-| Pedestrian AP, IoU 0.5, moderate | – | – |
-| Median distance error, clearly visible cars | | – |
+Measured on 1,500 random frames of the KITTI object benchmark (labelled cars and pedestrians, distances from
+LiDAR). YOLOv2 never saw these labels. Two object heights for the distance estimate were fitted on 750 frames and
+everything below about distance comes from the other 750.
 
-On the demo drive (KITTI tracking sequence 0011), the camera's time to collision follows the LiDAR one with a
-median error of about 20%, with no false "danger" warnings.
+**Finding objects** (average precision, KITTI *moderate* difficulty):
+
+| | Whole frame (assignment) | Whole frame + 2 halves |
+|---|---|---|
+| Car, IoU 0.7 (KITTI's official bar) | 39.8% | **58.6%** |
+| Car, IoU 0.5 | 76.0% | **89.5%** |
+| Pedestrian, IoU 0.5 | 31.2% | **57.4%** |
+
+At the default score threshold (0.6), 89 of every 100 car boxes are real and it finds 83 of every 100 cars. Visible
+cars are found 97% of the time within 20 m, 75% at 30 to 40 m and 21% at 50 to 70 m. Pedestrians: 95% within 10 m,
+58% at 10 to 20 m and only 18% at 20 to 30 m.
+
+**Measuring distance** (camera estimate vs LiDAR, test frames):
+
+| | Median error | Within 20% |
+|---|---|---|
+| Clearly visible cars (1,116) | **7.2%** | 90% |
+| Partly hidden or cut-off cars (1,352) | 9.9% | 76% |
+| Clearly visible pedestrians (167) | **6.5%** | 93% |
+
+Fitting the car height (1.59 m instead of the textbook 1.50 m) cut the car error from 8.9% to 7.2%. The fitted
+pedestrian height (1.71 m) is the textbook value, so fitting changed nothing there.
+
+**Time to collision** on the demo drive (KITTI tracking sequence 0011, 14.5 s): the camera's TTC follows the
+LiDAR-derived TTC with a median error of 20%, and there are no false "danger" warnings. True TTC never falls below
+4.8 s, and the app's lowest estimate is 2.7 s (caution). The median distance error on this clip is 14%.
+
+Speed on a Colab T4 GPU: 59 ms per frame for one pass, 158 ms tiled. On a laptop CPU, about 0.4 s and 1.2 s.
+
+![Inside YOLO](assets/screenshots/inside.jpg)
 
 ## Get it running
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/dashcam-collision-warning.git
+git clone https://github.com/hassanayoub409/dashcam-collision-warning.git
 cd dashcam-collision-warning
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -82,8 +107,10 @@ needed, it only measures):
 1. Open `notebooks/evaluate_on_kitti.ipynb` in Google Colab with a T4 GPU and run all cells (about 20 to 30 minutes).
    KITTI frames are read directly out of the official zips with HTTP range requests: about 1.5 GB is downloaded
    instead of 27 GB.
-2. Unzip the downloaded `kitti_results.zip` into the project folder. It contains `models/kitti_eval.json` and
-   `assets/samples/` at the right paths.
+2. Unzip the downloaded `kitti_results.zip` into the project folder (`unzip kitti_results.zip` from the project
+   root). It contains `models/kitti_eval.json` and `assets/samples/` at the right paths. If you use Finder, *merge*
+   the folders rather than replacing `models/` and `assets/`: they hold other files (`yolov2.cfg`, the README
+   screenshots). The app re-downloads a missing `yolov2.cfg` on its own.
 
 Without these files the app still works on your own photos and videos; the KITTI demos and the reliability page
 explain what is missing.
