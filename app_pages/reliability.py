@@ -89,7 +89,9 @@ with tab_find:
         st.markdown(f"- **{r['Category']}s at your threshold ({current:.2f}):** of every 100 boxes drawn, "
                     f"**{r['precision'] * 100:.0f} are real**, and it finds **{r['recall'] * 100:.0f} of every 100** "
                     f"{r['Category'].lower()}s (KITTI moderate, IoU 0.5).")
-    st.caption(f"The app's default ({ev['recommended_score_threshold']:.2f}) balances the two for cars (best F1). "
+    best = ev["recommended_score_threshold"]
+    st.caption(f"The app's default ({round(best * 20) / 20:.2f}) is the slider step closest to {best:.3f}, the "
+               "threshold that balances the two best for cars (best F1). "
                "Change it in the sidebar and watch the dashed line move.")
 
     st.subheader("How far can it see?")
