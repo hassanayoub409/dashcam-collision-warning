@@ -33,23 +33,6 @@ frame ─► YOLOv2 (19×19×5 = 1,805 boxes) ─► score threshold + NMS ─�
                                                     └─► IoU tracker ─► time to collision from box growth ───┴─► CLEAR / CAUTION / BRAKE
 ```
 
-- **Detection.** The official YOLOv2 (COCO, 608×608) weights are read straight from darknet's `.weights` file into a
-  Keras rebuild of the network (`src/yolo/darknet.py`), with batch norm folded into the convolutions and darknet's
-  exact `reorg` layer. A unit test checks it against a line-by-line port of darknet's C code. No converted model
-  files are needed. The post-processing is the assignment's four functions (`src/yolo/postprocess.py`), whose unit
-  tests from the course still pass.
-- **Tiled detection (beyond the assignment).** YOLOv2 squeezes every image into a square, so a 1242×375 KITTI frame
-  keeps only 49% of its width and pedestrians become slivers. The detector can also look at two overlapping halves
-  and merge all candidates before NMS. On 1,500 KITTI frames this took pedestrian AP from 31% to 57% and the official
-  car AP from 40% to 59%, at about 2.7× the computing time.
-- **Distance.** `Z = f × H / h`: focal length f (from the camera's field of view), real height H, box height h.
-  The car and person heights are *fitted* on half of the KITTI frames and *tested* on the other half.
-- **In my lane.** Side offset `X = (u − cₓ) × Z / f`; an object is in the path if its nearest edge is within half a
-  lane (pedestrians and cyclists: one metre more).
-- **Warnings.** Photo: time headway = distance ÷ your speed (danger < 1 s, caution < 2 s). Video: **time to collision**
-  from the slope of 1/h over the last 1.5 s (a Theil–Sen fit, so one bad box cannot fake an approach). It needs no
-  calibration at all. Danger < 2 s (roughly where FCW systems alert), caution < 4 s.
-
 ## Results on KITTI
 
 Measured on 1,500 random frames of the KITTI object benchmark (labelled cars and pedestrians, distances from
@@ -100,25 +83,6 @@ streamlit run app.py
 On first start the app downloads the official YOLOv2 weights (204 MB, checksum-verified) into `models/`.
 Requires Python 3.9 to 3.12 (TensorFlow 2.16.2 has no 3.13 build; 2.16.2 is pinned because it is the last release with
 Intel-Mac wheels). `starlette` and `uvicorn` are pinned too: newer versions break Streamlit 1.60's image serving.
-
-**The demo frames, the demo clip and the evaluation results** are produced by one Colab notebook (no training is
-needed, it only measures):
-
-1. Open `notebooks/evaluate_on_kitti.ipynb` in Google Colab with a T4 GPU and run all cells (about 20 to 30 minutes).
-   KITTI frames are read directly out of the official zips with HTTP range requests: about 1.5 GB is downloaded
-   instead of 27 GB.
-2. Unzip the downloaded `kitti_results.zip` into the project folder (`unzip kitti_results.zip` from the project
-   root). It contains `models/kitti_eval.json` and `assets/samples/` at the right paths. If you use Finder, *merge*
-   the folders rather than replacing `models/` and `assets/`: they hold other files (`yolov2.cfg`, the README
-   screenshots). The app re-downloads a missing `yolov2.cfg` on its own.
-
-Without these files the app still works on your own photos and videos; the KITTI demos and the reliability page
-explain what is missing.
-
-**Deploy on Streamlit Community Cloud:** commit `models/kitti_eval.json` and `assets/samples/` (about 6 MB), choose
-Python 3.12. The weights are fetched on the first start (set `YOLO_WEIGHTS_URL` to use your own mirror).
-
-**Tests:** `pytest` (about 10 s, no weights or internet needed).
 
 ## Project structure
 
