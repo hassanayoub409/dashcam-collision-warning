@@ -171,3 +171,5 @@ tests/                          # pytest
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). The KITTI samples keep their CC BY-NC-SA 3.0 license.
+
+**This project was vibe-coded with Claude. Any conceptual creativity remains that of author.**
